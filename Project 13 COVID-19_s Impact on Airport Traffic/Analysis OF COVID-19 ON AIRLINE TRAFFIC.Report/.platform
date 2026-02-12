@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Analysis OF COVID-19 ON AIRLINE TRAFFIC"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b0676d98-57f1-4240-ac98-6838dd45044f"
+  }
+}

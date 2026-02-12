@@ -1,0 +1,9 @@
+{
+  "version": "4.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../Analysis OF COVID-19 ON AIRLINE TRAFFIC.SemanticModel"
+    },
+    "byConnection": null
+  }
+}

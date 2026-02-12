@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Analysis OF COVID-19 ON AIRLINE TRAFFIC"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "83324342-575d-41e2-b21f-26fc9848b01e"
+  }
+}
